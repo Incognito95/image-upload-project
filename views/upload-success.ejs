@@ -1,0 +1,13 @@
+<%- include('partials/header') %>
+
+    <div class="container mt-4">
+        <div class="alert alert-success" role="alert">
+            Your image has been uploaded successfully to Cloudinary!
+        </div>
+
+        <h1 class="mb-4">Image Preview</h1>
+        <img src="<%= imageUrl %>" width="250" />
+        <br><br><span class="text-muted">You can also view your uploaded image in the Cloudinary Media Library.</span>
+        <br><br>
+        <a href="https://console.cloudinary.com/app/c-f8a04636515f64df5f8a4558decab2/assets/media_library/search?sortDirection=desc&sortField=_score&search_id=recently_uploaded&view_mode=mosaic&q=%7B%22createdTimeOption%22%3A%22last7%22%7D"
+            class="btn text-white upload-success-cloudinary-btn" target="_blank">Go to Cloudinary</a>

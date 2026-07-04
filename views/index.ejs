@@ -1,0 +1,69 @@
+<%- include('partials/header') -%>
+
+    <!----------- Hero Section ---------->
+    <section class="overflow-hidden .container bg-hero">
+        <div class="container pt-5">
+            <div class="row align-items-center">
+
+                <!-- Left Content -->
+                <div class="col-lg-6 hero-left">
+
+                    <h1 class="display-3 my-4 text-white fw-bold">Image hosting made
+                        <br>simple
+                    </h1>
+
+                    <p class="lead text-white">
+                        Upload securely and share instantly.
+                        <br>Embed your images anywhere with a simple plugin.
+                        <br>Start <span class=" fw-bold text-decoration-underline">uploading</span> in seconds.
+                    <div class=" mt-7 d-flex">
+                        <button type="button" class="btn hero-section-upload-btn mt-3" data-bs-toggle="modal"
+                            data-bs-target="#exampleModal">
+                            <img width="24" height="24" src="https://img.icons8.com/material/24/upload--v1.png"
+                                alt="upload--v1" />
+                            Upload Image
+                        </button>
+                        <a href="https://console.cloudinary.com/app/c-f8a04636515f64df5f8a4558decab2/assets/media_library/search?sortDirection=desc&sortField=_score&search_id=recently_uploaded&view_mode=mosaic&q=%7B%22createdTimeOption%22%3A%22last7%22%7D"
+                            class="btn text-white go-to-cloudinary mt-3" target="_blank">Go to Cloudinary</a>
+                    </div>
+                    </p>
+                    <small class="text-white">Powered by <img src="/assets/images/logo.webp" alt="Cloudinary Logo"
+                            height="25" /></small>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!----------- Hero Section ---------->
+
+    <!----------- Features Section ---------->
+    <div class="container px-4 py-5" id="featured-3">
+        <h2 class="pb-2 border-bottom">What we offer</h2>
+        <div class="row g-4 py-5 row-cols-1 row-cols-lg-3">
+            <div class="feature col">
+                <h3 class="fs-2 text-body-emphasis">Fast Uploads</h3>
+                <p>Upload your images in seconds with a smooth, drag-and-drop experience. Whether you're sharing a
+                    single photo or an entire collection, getting your files online is quick and effortless.
+                    <svg class="bi" aria-hidden="true">
+                        <use xlink:href="#chevron-right"></use>
+                    </svg> </a>
+            </div>
+            <div class="feature col">
+                <h3 class="fs-2 text-body-emphasis">Secure Storage</h3>
+                <p>Your images are stored safely with reliable cloud infrastructure and privacy-focused features. Keep
+                    your content protected while accessing it whenever you need it.</p>
+                <svg class="bi" aria-hidden="true">
+                    <use xlink:href="#chevron-right"></use>
+                </svg> </a>
+            </div>
+            <div class="feature col">
+                <h3 class="fs-2 text-body-emphasis">Easy Sharing</h3>
+                <p>Share your images instantly using direct links. Send photos to friends, clients, or your community
+                    without complicated steps or unnecessary downloads.</p>
+                <svg class="bi" aria-hidden="true">
+                    <use xlink:href="#chevron-right"></use>
+                </svg> </a>
+            </div>
+        </div>
+    </div>
+
+    <%- include('partials/footer') -%>

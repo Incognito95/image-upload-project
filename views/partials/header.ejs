@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>
+        <%= title %>
+    </title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="/"><img src="/assets/images/logo.webp" class="" alt=" Logo" height="30"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active text-white" href="/">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="/about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="/contact">Contact</a>
+                    </li>
+                </ul>
+
+                <!-- Button trigger modal -->
+                <button type="button" class="btn btn-primary upload-image-modal-btn text-black" data-bs-toggle="modal"
+                    data-bs-target="#exampleModal">
+                    <img width="24" height="24" src="https://img.icons8.com/material/24/upload--v1.png"
+                        alt="upload--v1" />
+                    Upload Image
+                </button>
+
+                <!-- Modal -->
+                <div class="modal" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+                    aria-hidden="true">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h1 class="modal-title fs-5" id="exampleModalLabel">Image Upload</h1>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                    aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body bg-light">
+                                <div class="mb-3">
+                                    <input type="file" id="imageInput" class="form-control" accept="image/*" />
+                                </div>
+
+                                <button type="button" id="uploadBtn" class="btn btn-success">
+                                    Upload
+                                </button>
+
+                                <div class="progress mt-3">
+                                    <div id="progressBar" class="progress-bar" style="width: 0%;">0%</div>
+                                </div>
+
+                                <img id="preview" style="max-width: 200px; margin-top: 10px; display: none;" />
+                                <div id="alertBox"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn btn-outline-success search-btn text-white" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>

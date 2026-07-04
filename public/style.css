@@ -1,0 +1,55 @@
+*,
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1720px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.navbar {
+    background-color: black;
+}
+
+.bg-hero {
+    background-image: url('/assets/images/hero-image.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 550px;
+}
+
+.search-btn,
+.upload-btn {
+    background-color: #198755;
+}
+
+.upload-image-modal-btn,
+.go-to-cloudinary,
+.upload-image-modal-btn:hover {
+    margin-right: 15px;
+    background-color: #e9ecef;
+    border: none;
+}
+
+.go-to-cloudinary,
+.go-to-cloudinary:hover,
+.go-to-cloudinary {
+    background-color: #3448C5;
+    border: none;
+    margin-left: 15px;
+}
+
+.hero-section-upload-btn,
+.hero-section-upload-btn:hover {
+    background-color: #e9ecef;
+}
+
+.upload-success-cloudinary-btn,
+.upload-success-cloudinary-btn:hover {
+    background-color: #3448C5;
+    border: none;
+}
